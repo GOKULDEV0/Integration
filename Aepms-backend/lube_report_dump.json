@@ -1,0 +1,221 @@
+{
+    "metadata": {
+        "vessel_name": "GCL GANGA",
+        "report_date": "2025-10-26",
+        "lab_name": "Shell LubeAnalyst",
+        "file_name": "GCL GANGA -96.pdf"
+    },
+    "machineries": [
+        {
+            "id": 1,
+            "name": "Main Engine - System",
+            "status": "Warning",
+            "sample_info": {
+                "date": "2025-10-11",
+                "number": "60500539",
+                "hours_equipment": 60692.0
+            },
+            "chemistry": {
+                "physical": {
+                    "viscosity_100c": 13.09,
+                    "viscosity_40c": null,
+                    "flash_point": 190.0,
+                    "tbn": 9.1,
+                    "tan": null
+                },
+                "wear": {
+                    "iron": 9.0,
+                    "chromium": 1.0,
+                    "tin": 1.0,
+                    "lead": 15.0,
+                    "copper": 6.0,
+                    "aluminium": 1.0,
+                    "vanadium": 2.0
+                },
+                "contamination": {
+                    "silicon": 2.0,
+                    "sodium": 0.0,
+                    "water_pct": 0.0
+                },
+                "additives": {
+                    "calcium": 0.4,
+                    "zinc": 0.03,
+                    "phosphorus": 0.02,
+                    "barium": 0.0,
+                    "magnesium": 13.0,
+                    "molybdenum": 0.0,
+                    "boron": 0.0
+                }
+            }
+        },
+        {
+            "id": 3,
+            "name": "Stern Tube - Bearings and Seals",
+            "status": "Normal",
+            "sample_info": {
+                "date": "2025-10-11",
+                "number": "60500543",
+                "hours_equipment": 60692.0
+            },
+            "chemistry": {
+                "physical": {
+                    "viscosity_100c": null,
+                    "viscosity_40c": 107.2,
+                    "flash_point": null,
+                    "tbn": null,
+                    "tan": 0.5
+                },
+                "wear": {
+                    "iron": 4.0,
+                    "chromium": 2.0,
+                    "tin": 3.0,
+                    "lead": 7.0,
+                    "copper": 4.0,
+                    "aluminium": 0.0,
+                    "nickel": 1.0,
+                    "vanadium": 0.0
+                },
+                "contamination": {
+                    "silicon": 4.0,
+                    "sodium": 0.0,
+                    "water_pct": 0.0
+                },
+                "additives": {
+                    "calcium": 0.22,
+                    "zinc": 0.04,
+                    "phosphorus": 0.03,
+                    "barium": 0.0,
+                    "magnesium": 9.0,
+                    "molybdenum": 1.0,
+                    "boron": 0.0
+                }
+            }
+        },
+        {
+            "id": 5,
+            "name": "Auxiliary Diesel Engine No.1 - Crankcase",
+            "status": "Normal",
+            "sample_info": {
+                "date": "2025-10-11",
+                "number": "60500540",
+                "hours_equipment": 10128.0
+            },
+            "chemistry": {
+                "physical": {
+                    "viscosity_100c": 15.98,
+                    "viscosity_40c": null,
+                    "flash_point": 190.0,
+                    "tbn": 31.52,
+                    "tan": null
+                },
+                "wear": {
+                    "iron": 13.0,
+                    "chromium": 3.0,
+                    "tin": 2.0,
+                    "lead": 2.0,
+                    "copper": 3.0,
+                    "aluminium": 3.0,
+                    "vanadium": 8.0
+                },
+                "contamination": {
+                    "silicon": 12.0,
+                    "sodium": 0.0,
+                    "water_pct": 0.1
+                },
+                "additives": {
+                    "calcium": 1.14,
+                    "zinc": 0.05,
+                    "phosphorus": 0.04,
+                    "barium": 0.0,
+                    "magnesium": 32.0,
+                    "molybdenum": 2.0,
+                    "boron": 9.0
+                }
+            }
+        },
+        {
+            "id": 7,
+            "name": "Auxiliary Diesel Engine No.2 - Crankcase",
+            "status": "Normal",
+            "sample_info": {
+                "date": "2025-10-11",
+                "number": "60500541",
+                "hours_equipment": 10445.0
+            },
+            "chemistry": {
+                "physical": {
+                    "viscosity_100c": 15.46,
+                    "viscosity_40c": null,
+                    "flash_point": 190.0,
+                    "tbn": 33.12,
+                    "tan": null
+                },
+                "wear": {
+                    "iron": 10.0,
+                    "chromium": 2.0,
+                    "tin": 1.0,
+                    "lead": 0.0,
+                    "copper": 2.0,
+                    "aluminium": 3.0,
+                    "vanadium": 5.0
+                },
+                "contamination": {
+                    "silicon": 10.0,
+                    "sodium": 0.0,
+                    "water_pct": 0.1
+                },
+                "additives": {
+                    "calcium": 1.17,
+                    "zinc": 0.05,
+                    "phosphorus": 0.04,
+                    "barium": 0.0,
+                    "magnesium": 33.0,
+                    "molybdenum": 1.0,
+                    "boron": 9.0
+                }
+            }
+        },
+        {
+            "id": 9,
+            "name": "Auxiliary Diesel Engine No.3 - Crankcase",
+            "status": "Normal",
+            "sample_info": {
+                "date": "2025-10-11",
+                "number": "60500542",
+                "hours_equipment": 10741.0
+            },
+            "chemistry": {
+                "physical": {
+                    "viscosity_100c": 16.0,
+                    "viscosity_40c": null,
+                    "flash_point": 190.0,
+                    "tbn": 29.84,
+                    "tan": null
+                },
+                "wear": {
+                    "iron": 14.0,
+                    "chromium": 3.0,
+                    "tin": 1.0,
+                    "lead": 2.0,
+                    "copper": 3.0,
+                    "aluminium": 3.0,
+                    "vanadium": 9.0
+                },
+                "contamination": {
+                    "silicon": 13.0,
+                    "sodium": 0.0,
+                    "water_pct": 0.1
+                },
+                "additives": {
+                    "calcium": 1.18,
+                    "zinc": 0.05,
+                    "phosphorus": 0.04,
+                    "barium": 0.0,
+                    "magnesium": 33.0,
+                    "molybdenum": 0.0,
+                    "boron": 10.0
+                }
+            }
+        }
+    ]
+}

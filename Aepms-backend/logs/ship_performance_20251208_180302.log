@@ -1,0 +1,376 @@
+2025-12-08 18:03:02,201 | __main__             | INFO     | Logging initialized. Log file: logs\ship_performance_20251208_180302.log
+2025-12-08 18:03:02,202 | __main__             | INFO     | Processing Main Engine Excel file: C:\Users\GOKUL\Desktop\Ozellar_project\Aepms-backend\data\Engine_Performance_Data.xlsx
+2025-12-08 18:03:02,203 | __main__             | INFO     | Processing Auxiliary Engine Excel file: C:\Users\GOKUL\Desktop\Ozellar_project\Aepms-backend\data\ae_shop_trial.xlsx
+2025-12-08 18:03:02,204 | __main__             | INFO     | Configuration:
+2025-12-08 18:03:02,235 | __main__             | INFO     |   Database: postgresql+psycopg2://gokul:****@localhost:5432/Ozellar_Project
+2025-12-08 18:03:02,235 | __main__             | INFO     |   Log Level: INFO
+2025-12-08 18:03:02,236 | __main__             | INFO     |   Data Directory: data
+2025-12-08 18:03:02,236 | __main__             | INFO     | Validating Main Engine Excel file...
+2025-12-08 18:03:02,238 | __main__             | INFO     | Excel file validated: C:\Users\GOKUL\Desktop\Ozellar_project\Aepms-backend\data\Engine_Performance_Data.xlsx (41,746 bytes)
+2025-12-08 18:03:02,239 | __main__             | INFO     | Validating Auxiliary Engine Excel file...
+2025-12-08 18:03:02,241 | __main__             | INFO     | Excel file validated: C:\Users\GOKUL\Desktop\Ozellar_project\Aepms-backend\data\ae_shop_trial.xlsx (27,361 bytes)
+2025-12-08 18:03:02,242 | __main__             | INFO     | Initializing database connection...
+2025-12-08 18:03:02,588 | sqlalchemy.engine.Engine | INFO     | select pg_catalog.version()
+2025-12-08 18:03:02,590 | sqlalchemy.engine.Engine | INFO     | [raw sql] {}
+2025-12-08 18:03:02,593 | sqlalchemy.engine.Engine | INFO     | select current_schema()
+2025-12-08 18:03:02,594 | sqlalchemy.engine.Engine | INFO     | [raw sql] {}
+2025-12-08 18:03:02,596 | sqlalchemy.engine.Engine | INFO     | show standard_conforming_strings
+2025-12-08 18:03:02,597 | sqlalchemy.engine.Engine | INFO     | [raw sql] {}
+2025-12-08 18:03:02,599 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,600 | sqlalchemy.engine.Engine | INFO     | SELECT version(), current_database(), current_user
+2025-12-08 18:03:02,601 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00175s] {}
+2025-12-08 18:03:02,603 | app.database         | INFO     | ✅ Database connection successful!
+2025-12-08 18:03:02,603 | app.database         | INFO     | PostgreSQL version: PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35217, 64-bit
+2025-12-08 18:03:02,603 | app.database         | INFO     | Database: Ozellar_Project
+2025-12-08 18:03:02,603 | app.database         | INFO     | User: gokul
+2025-12-08 18:03:02,604 | sqlalchemy.engine.Engine | INFO     | ROLLBACK
+2025-12-08 18:03:02,606 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,612 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,612 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00112s] {'table_name': 'organizations', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,617 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,618 | sqlalchemy.engine.Engine | INFO     | [cached since 0.007372s ago] {'table_name': 'users', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,622 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,624 | sqlalchemy.engine.Engine | INFO     | [cached since 0.01253s ago] {'table_name': 'role_permissions', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,629 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,631 | sqlalchemy.engine.Engine | INFO     | [cached since 0.01958s ago] {'table_name': 'vessel_info', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,636 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,638 | sqlalchemy.engine.Engine | INFO     | [cached since 0.02645s ago] {'table_name': 'shop_trial_session', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,643 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,645 | sqlalchemy.engine.Engine | INFO     | [cached since 0.03398s ago] {'table_name': 'shop_trial_performance_data', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,651 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,653 | sqlalchemy.engine.Engine | INFO     | [cached since 0.04168s ago] {'table_name': 'monthly_report_header', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,658 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,660 | sqlalchemy.engine.Engine | INFO     | [cached since 0.04876s ago] {'table_name': 'monthly_report_details_jsonb', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,665 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,667 | sqlalchemy.engine.Engine | INFO     | [cached since 0.05606s ago] {'table_name': 'monthly_iso_performance_data', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,672 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,673 | sqlalchemy.engine.Engine | INFO     | [cached since 0.06217s ago] {'table_name': 'baseline_performance_data', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,679 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,680 | sqlalchemy.engine.Engine | INFO     | [cached since 0.06888s ago] {'table_name': 'me_normal_status', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,686 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,688 | sqlalchemy.engine.Engine | INFO     | [cached since 0.07645s ago] {'table_name': 'me_warning_alert', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,693 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,694 | sqlalchemy.engine.Engine | INFO     | [cached since 0.08294s ago] {'table_name': 'me_critical_alert', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,699 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,701 | sqlalchemy.engine.Engine | INFO     | [cached since 0.08969s ago] {'table_name': 'me_alert_summary', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,706 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,707 | sqlalchemy.engine.Engine | INFO     | [cached since 0.09585s ago] {'table_name': 'me_deviation_history', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,712 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,713 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1021s ago] {'table_name': 'vessel_generator', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,719 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,721 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1099s ago] {'table_name': 'generator_baseline_data', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,726 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,727 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1157s ago] {'table_name': 'generator_monthly_report_header', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,729 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,730 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1184s ago] {'table_name': 'generator_monthly_report_details_jsonb', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,734 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,736 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1249s ago] {'table_name': 'generator_performance_graph_data', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,741 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,743 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1319s ago] {'table_name': 'ae_normal_status', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,748 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,749 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1382s ago] {'table_name': 'ae_warning_alert', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,755 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,757 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1453s ago] {'table_name': 'ae_critical_alert', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,762 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,765 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1537s ago] {'table_name': 'ae_alert_summary', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,772 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,774 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1629s ago] {'table_name': 'ae_deviation_history', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,780 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,782 | app.database         | INFO     | ✅ All tables created successfully!
+2025-12-08 18:03:02,806 | app.database         | ERROR    | Failed to seed data: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
+2025-12-08 18:03:02,809 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,810 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE vessel_info ADD COLUMN IF NOT EXISTS csr_power_kw NUMERIC(8, 2) NULL
+2025-12-08 18:03:02,811 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00205s] {}
+2025-12-08 18:03:02,815 | app.database         | INFO     | ✅ Migration applied: added column csr_power_kw to vessel_info
+2025-12-08 18:03:02,816 | sqlalchemy.engine.Engine | INFO     | COMMENT ON COLUMN vessel_info.csr_power_kw IS 'Contracted Service Rating Power (kW) from STR.'
+2025-12-08 18:03:02,817 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00147s] {}
+2025-12-08 18:03:02,819 | app.database         | INFO     | ✅ Migration applied: added comment for csr_power_kw
+2025-12-08 18:03:02,820 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE vessel_info ADD COLUMN IF NOT EXISTS barred_speed_rpm_start NUMERIC(6, 2) NULL
+2025-12-08 18:03:02,820 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00076s] {}
+2025-12-08 18:03:02,822 | app.database         | INFO     | ✅ Migration applied: added column barred_speed_rpm_start to vessel_info
+2025-12-08 18:03:02,823 | sqlalchemy.engine.Engine | INFO     | COMMENT ON COLUMN vessel_info.barred_speed_rpm_start IS 'Start of the main engine barred speed range (rpm) from TVC.'
+2025-12-08 18:03:02,823 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00094s] {}
+2025-12-08 18:03:02,824 | app.database         | INFO     | ✅ Migration applied: added comment for barred_speed_rpm_start
+2025-12-08 18:03:02,825 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE vessel_info ADD COLUMN IF NOT EXISTS barred_speed_rpm_end NUMERIC(6, 2) NULL
+2025-12-08 18:03:02,826 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00067s] {}
+2025-12-08 18:03:02,827 | app.database         | INFO     | ✅ Migration applied: added column barred_speed_rpm_end to vessel_info
+2025-12-08 18:03:02,828 | sqlalchemy.engine.Engine | INFO     | COMMENT ON COLUMN vessel_info.barred_speed_rpm_end IS 'End of the main engine barred speed range (rpm) from TVC.'
+2025-12-08 18:03:02,829 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00119s] {}
+2025-12-08 18:03:02,831 | app.database         | INFO     | ✅ Migration applied: added comment for barred_speed_rpm_end
+2025-12-08 18:03:02,832 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,834 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,835 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE monthly_report_header ALTER COLUMN barometric_pressure_mmh2o TYPE numeric(8,3)
+2025-12-08 18:03:02,836 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00152s] {}
+2025-12-08 18:03:02,838 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,841 | app.database         | INFO     | ✅ Migration applied: widened barometric_pressure_mmh2o to numeric(8,3)
+2025-12-08 18:03:02,841 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,842 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE monthly_report_header ADD COLUMN IF NOT EXISTS fo_consumption_mt_hr numeric(6,3) NULL
+2025-12-08 18:03:02,845 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00354s] {}
+2025-12-08 18:03:02,847 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,848 | app.database         | INFO     | ✅ Migration applied: added fo_consumption_mt_hr to monthly_report_header
+2025-12-08 18:03:02,849 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,850 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE monthly_report_header ADD COLUMN IF NOT EXISTS fuel_injection_pump_index_mm numeric(6,1) NULL
+2025-12-08 18:03:02,850 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00158s] {}
+2025-12-08 18:03:02,852 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,853 | app.database         | INFO     | ✅ Migration applied: added fuel_injection_pump_index_mm to monthly_report_header
+2025-12-08 18:03:02,854 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,855 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE monthly_report_header ADD COLUMN IF NOT EXISTS exh_temp_cylinder_outlet_ave_c numeric(5,1) NULL
+2025-12-08 18:03:02,855 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00140s] {}
+2025-12-08 18:03:02,857 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,859 | app.database         | INFO     | ✅ Migration applied: added exh_temp_cylinder_outlet_ave_c to monthly_report_header
+2025-12-08 18:03:02,860 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,861 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE vessel_info ALTER COLUMN vessel_id DROP NOT NULL
+2025-12-08 18:03:02,861 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00150s] {}
+2025-12-08 18:03:02,862 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,864 | app.database         | INFO     | ✅ Migration applied: vessel_info.vessel_id set to NULLABLE
+2025-12-08 18:03:02,865 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,866 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE users ADD COLUMN IF NOT EXISTS permissions JSONB NULL
+2025-12-08 18:03:02,868 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00204s] {}
+2025-12-08 18:03:02,869 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,871 | app.database         | INFO     | ✅ Migration applied: added permissions column to users
+2025-12-08 18:03:02,872 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,873 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE users ADD COLUMN IF NOT EXISTS password_hash VARCHAR NULL
+2025-12-08 18:03:02,873 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00184s] {}
+2025-12-08 18:03:02,875 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,877 | app.database         | INFO     | ✅ Migration applied: added password_hash column to users
+2025-12-08 18:03:02,877 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,878 | sqlalchemy.engine.Engine | INFO     | ALTER TABLE users ADD COLUMN IF NOT EXISTS created_by VARCHAR NULL
+2025-12-08 18:03:02,879 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00138s] {}
+2025-12-08 18:03:02,880 | sqlalchemy.engine.Engine | INFO     | COMMIT
+2025-12-08 18:03:02,882 | app.database         | INFO     | ✅ Migration applied: added created_by column to users
+2025-12-08 18:03:02,885 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:02,885 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s]) AND pg_catalog.pg_class.relpersistence != %(relpersistence_1)s AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:02,886 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00144s] {'param_1': 'r', 'param_2': 'p', 'relpersistence_1': 't', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:02,899 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_attribute.attname AS name, pg_catalog.format_type(pg_catalog.pg_attribute.atttypid, pg_catalog.pg_attribute.atttypmod) AS format_type, (SELECT pg_catalog.pg_get_expr(pg_catalog.pg_attrdef.adbin, pg_catalog.pg_attrdef.adrelid) AS pg_get_expr_1 
+FROM pg_catalog.pg_attrdef 
+WHERE pg_catalog.pg_attrdef.adrelid = pg_catalog.pg_attribute.attrelid AND pg_catalog.pg_attrdef.adnum = pg_catalog.pg_attribute.attnum AND pg_catalog.pg_attribute.atthasdef) AS "default", pg_catalog.pg_attribute.attnotnull AS not_null, pg_catalog.pg_class.relname AS table_name, pg_catalog.pg_description.description AS comment, pg_catalog.pg_attribute.attgenerated AS generated, (SELECT json_build_object(%(json_build_object_2)s, pg_catalog.pg_attribute.attidentity = %(attidentity_1)s, %(json_build_object_3)s, pg_catalog.pg_sequence.seqstart, %(json_build_object_4)s, pg_catalog.pg_sequence.seqincrement, %(json_build_object_5)s, pg_catalog.pg_sequence.seqmin, %(json_build_object_6)s, pg_catalog.pg_sequence.seqmax, %(json_build_object_7)s, pg_catalog.pg_sequence.seqcache, %(json_build_object_8)s, pg_catalog.pg_sequence.seqcycle) AS json_build_object_1 
+FROM pg_catalog.pg_sequence 
+WHERE pg_catalog.pg_attribute.attidentity != %(attidentity_2)s AND pg_catalog.pg_sequence.seqrelid = CAST(CAST(pg_catalog.pg_get_serial_sequence(CAST(CAST(pg_catalog.pg_attribute.attrelid AS REGCLASS) AS TEXT), pg_catalog.pg_attribute.attname) AS REGCLASS) AS OID)) AS identity_options 
+FROM pg_catalog.pg_class LEFT OUTER JOIN pg_catalog.pg_attribute ON pg_catalog.pg_class.oid = pg_catalog.pg_attribute.attrelid AND pg_catalog.pg_attribute.attnum > %(attnum_1)s AND NOT pg_catalog.pg_attribute.attisdropped LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_description.objoid = pg_catalog.pg_attribute.attrelid AND pg_catalog.pg_description.objsubid = pg_catalog.pg_attribute.attnum JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s AND pg_catalog.pg_class.relname IN (%(filter_names_1)s, %(filter_names_2)s, %(filter_names_3)s, %(filter_names_4)s, %(filter_names_5)s, %(filter_names_6)s, %(filter_names_7)s, %(filter_names_8)s, %(filter_names_9)s, %(filter_names_10)s, %(filter_names_11)s, %(filter_names_12)s, %(filter_names_13)s, %(filter_names_14)s, %(filter_names_15)s, %(filter_names_16)s, %(filter_names_17)s, %(filter_names_18)s, %(filter_names_19)s, %(filter_names_20)s, %(filter_names_21)s, %(filter_names_22)s, %(filter_names_23)s, %(filter_names_24)s, %(filter_names_25)s, %(filter_names_26)s, %(filter_names_27)s) ORDER BY pg_catalog.pg_class.relname, pg_catalog.pg_attribute.attnum
+2025-12-08 18:03:02,901 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00154s] {'json_build_object_2': 'always', 'attidentity_1': 'a', 'json_build_object_3': 'start', 'json_build_object_4': 'increment', 'json_build_object_5': 'minvalue', 'json_build_object_6': 'maxvalue', 'json_build_object_7': 'cache', 'json_build_object_8': 'cycle', 'attidentity_2': '', 'attnum_1': 0, 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'nspname_1': 'pg_catalog', 'filter_names_1': 'luboil_report', 'filter_names_2': 'vessel_info', 'filter_names_3': 'luboil_sample', 'filter_names_4': 'me_alert_summary', 'filter_names_5': 'me_deviation_history', 'filter_names_6': 'generator_monthly_report_header', 'filter_names_7': 'generator_baseline_data', 'filter_names_8': 'generator_monthly_report_details_jsonb', 'filter_names_9': 'generator_performance_graph_data', 'filter_names_10': 'ae_normal_status', 'filter_names_11': 'role_permissions', 'filter_names_12': 'shop_trial_session', 'filter_names_13': 'monthly_report_header', 'filter_names_14': 'baseline_performance_data', 'filter_names_15': 'me_normal_status', 'filter_names_16': 'me_warning_alert', 'filter_names_17': 'me_critical_alert', 'filter_names_18': 'vessel_generator', 'filter_names_19': 'organizations', 'filter_names_20': 'users', 'filter_names_21': 'shop_trial_performance_data', 'filter_names_22': 'monthly_report_details_jsonb', 'filter_names_23': 'monthly_iso_performance_data', 'filter_names_24': 'ae_warning_alert', 'filter_names_25': 'ae_critical_alert', 'filter_names_26': 'ae_alert_summary', 'filter_names_27': 'ae_deviation_history'}
+2025-12-08 18:03:02,929 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_type.typname AS name, pg_catalog.format_type(pg_catalog.pg_type.typbasetype, pg_catalog.pg_type.typtypmod) AS attype, NOT pg_catalog.pg_type.typnotnull AS nullable, pg_catalog.pg_type.typdefault AS "default", pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AS visible, pg_catalog.pg_namespace.nspname AS schema, domain_constraints.condefs, domain_constraints.connames, pg_catalog.pg_collation.collname 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace LEFT OUTER JOIN pg_catalog.pg_collation ON pg_catalog.pg_type.typcollation = pg_catalog.pg_collation.oid LEFT OUTER JOIN (SELECT pg_catalog.pg_constraint.contypid AS contypid, array_agg(pg_catalog.pg_get_constraintdef(pg_catalog.pg_constraint.oid, %(pg_get_constraintdef_1)s)) AS condefs, array_agg(CAST(pg_catalog.pg_constraint.conname AS TEXT)) AS connames 
+FROM pg_catalog.pg_constraint 
+WHERE pg_catalog.pg_constraint.contypid != %(contypid_1)s GROUP BY pg_catalog.pg_constraint.contypid) AS domain_constraints ON pg_catalog.pg_type.oid = domain_constraints.contypid 
+WHERE pg_catalog.pg_type.typtype = %(typtype_1)s ORDER BY pg_catalog.pg_namespace.nspname, pg_catalog.pg_type.typname
+2025-12-08 18:03:02,930 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00126s] {'pg_get_constraintdef_1': True, 'contypid_1': 0, 'typtype_1': 'd'}
+2025-12-08 18:03:02,946 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_type.typname AS name, pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AS visible, pg_catalog.pg_namespace.nspname AS schema, lbl_agg.labels AS labels 
+FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace LEFT OUTER JOIN (SELECT pg_catalog.pg_enum.enumtypid AS enumtypid, array_agg(CAST(pg_catalog.pg_enum.enumlabel AS TEXT) ORDER BY pg_catalog.pg_enum.enumsortorder) AS labels 
+FROM pg_catalog.pg_enum GROUP BY pg_catalog.pg_enum.enumtypid) AS lbl_agg ON pg_catalog.pg_type.oid = lbl_agg.enumtypid 
+WHERE pg_catalog.pg_type.typtype = %(typtype_1)s ORDER BY pg_catalog.pg_namespace.nspname, pg_catalog.pg_type.typname
+2025-12-08 18:03:02,948 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00188s] {'typtype_1': 'e'}
+2025-12-08 18:03:02,964 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.oid, pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s AND pg_catalog.pg_class.relname IN (%(filter_names_1)s, %(filter_names_2)s, %(filter_names_3)s, %(filter_names_4)s, %(filter_names_5)s, %(filter_names_6)s, %(filter_names_7)s, %(filter_names_8)s, %(filter_names_9)s, %(filter_names_10)s, %(filter_names_11)s, %(filter_names_12)s, %(filter_names_13)s, %(filter_names_14)s, %(filter_names_15)s, %(filter_names_16)s, %(filter_names_17)s, %(filter_names_18)s, %(filter_names_19)s, %(filter_names_20)s, %(filter_names_21)s, %(filter_names_22)s, %(filter_names_23)s, %(filter_names_24)s, %(filter_names_25)s, %(filter_names_26)s, %(filter_names_27)s)
+2025-12-08 18:03:02,965 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00134s] {'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'nspname_1': 'pg_catalog', 'filter_names_1': 'luboil_report', 'filter_names_2': 'vessel_info', 'filter_names_3': 'luboil_sample', 'filter_names_4': 'me_alert_summary', 'filter_names_5': 'me_deviation_history', 'filter_names_6': 'generator_monthly_report_header', 'filter_names_7': 'generator_baseline_data', 'filter_names_8': 'generator_monthly_report_details_jsonb', 'filter_names_9': 'generator_performance_graph_data', 'filter_names_10': 'ae_normal_status', 'filter_names_11': 'role_permissions', 'filter_names_12': 'shop_trial_session', 'filter_names_13': 'monthly_report_header', 'filter_names_14': 'baseline_performance_data', 'filter_names_15': 'me_normal_status', 'filter_names_16': 'me_warning_alert', 'filter_names_17': 'me_critical_alert', 'filter_names_18': 'vessel_generator', 'filter_names_19': 'organizations', 'filter_names_20': 'users', 'filter_names_21': 'shop_trial_performance_data', 'filter_names_22': 'monthly_report_details_jsonb', 'filter_names_23': 'monthly_iso_performance_data', 'filter_names_24': 'ae_warning_alert', 'filter_names_25': 'ae_critical_alert', 'filter_names_26': 'ae_alert_summary', 'filter_names_27': 'ae_deviation_history'}
+2025-12-08 18:03:02,976 | sqlalchemy.engine.Engine | INFO     | SELECT attr.conrelid, array_agg(CAST(attr.attname AS TEXT) ORDER BY attr.ord) AS cols, attr.conname, min(attr.description) AS description, min(attr.indnkeyatts) AS indnkeyatts, bool_and(attr.indnullsnotdistinct) AS indnullsnotdistinct 
+FROM (SELECT con.conrelid AS conrelid, con.conname AS conname, con.description AS description, con.ord AS ord, con.indnkeyatts AS indnkeyatts, con.indnullsnotdistinct AS indnullsnotdistinct, pg_catalog.pg_attribute.attname AS attname 
+FROM pg_catalog.pg_attribute JOIN (SELECT pg_catalog.pg_constraint.conrelid AS conrelid, pg_catalog.pg_constraint.conname AS conname, unnest(pg_catalog.pg_index.indkey) AS attnum, generate_subscripts(pg_catalog.pg_index.indkey, %(generate_subscripts_1)s) AS ord, pg_catalog.pg_index.indnkeyatts AS indnkeyatts, pg_catalog.pg_index.indnullsnotdistinct AS indnullsnotdistinct, pg_catalog.pg_description.description AS description 
+FROM pg_catalog.pg_constraint JOIN pg_catalog.pg_index ON pg_catalog.pg_constraint.conindid = pg_catalog.pg_index.indexrelid LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_description.objoid = pg_catalog.pg_constraint.oid 
+WHERE pg_catalog.pg_constraint.contype = %(contype)s AND pg_catalog.pg_constraint.conrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS con ON pg_catalog.pg_attribute.attnum = con.attnum AND pg_catalog.pg_attribute.attrelid = con.conrelid 
+WHERE con.conrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS attr GROUP BY attr.conrelid, attr.conname ORDER BY attr.conrelid, attr.conname
+2025-12-08 18:03:02,978 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00266s] {'generate_subscripts_1': 1, 'contype': 'p', 'oids_1': 26272, 'oids_2': 25860, 'oids_3': 26290, 'oids_4': 26510, 'oids_5': 26533, 'oids_6': 26595, 'oids_7': 26555, 'oids_8': 26578, 'oids_9': 26611, 'oids_10': 26625, 'oids_11': 26321, 'oids_12': 26332, 'oids_13': 26353, 'oids_14': 26374, 'oids_15': 26392, 'oids_16': 26400, 'oids_17': 26408, 'oids_18': 26416, 'oids_19': 26432, 'oids_20': 26308, 'oids_21': 26448, 'oids_22': 26468, 'oids_23': 26486, 'oids_24': 26644, 'oids_25': 26663, 'oids_26': 26682, 'oids_27': 26704}
+2025-12-08 18:03:03,008 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname, pg_catalog.pg_constraint.conname, CASE WHEN (pg_catalog.pg_constraint.oid IS NOT NULL) THEN pg_catalog.pg_get_constraintdef(pg_catalog.pg_constraint.oid, %(pg_get_constraintdef_1)s) END AS anon_1, nsp_ref.nspname, pg_catalog.pg_description.description 
+FROM pg_catalog.pg_class LEFT OUTER JOIN pg_catalog.pg_constraint ON pg_catalog.pg_class.oid = pg_catalog.pg_constraint.conrelid AND pg_catalog.pg_constraint.contype = %(contype_1)s LEFT OUTER JOIN pg_catalog.pg_class AS cls_ref ON cls_ref.oid = pg_catalog.pg_constraint.confrelid LEFT OUTER JOIN pg_catalog.pg_namespace AS nsp_ref ON cls_ref.relnamespace = nsp_ref.oid LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_description.objoid = pg_catalog.pg_constraint.oid JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s AND pg_catalog.pg_class.relname IN (%(filter_names_1)s, %(filter_names_2)s, %(filter_names_3)s, %(filter_names_4)s, %(filter_names_5)s, %(filter_names_6)s, %(filter_names_7)s, %(filter_names_8)s, %(filter_names_9)s, %(filter_names_10)s, %(filter_names_11)s, %(filter_names_12)s, %(filter_names_13)s, %(filter_names_14)s, %(filter_names_15)s, %(filter_names_16)s, %(filter_names_17)s, %(filter_names_18)s, %(filter_names_19)s, %(filter_names_20)s, %(filter_names_21)s, %(filter_names_22)s, %(filter_names_23)s, %(filter_names_24)s, %(filter_names_25)s, %(filter_names_26)s, %(filter_names_27)s) ORDER BY pg_catalog.pg_class.relname, pg_catalog.pg_constraint.conname
+2025-12-08 18:03:03,010 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00205s] {'pg_get_constraintdef_1': True, 'contype_1': 'f', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'nspname_1': 'pg_catalog', 'filter_names_1': 'luboil_report', 'filter_names_2': 'vessel_info', 'filter_names_3': 'luboil_sample', 'filter_names_4': 'me_alert_summary', 'filter_names_5': 'me_deviation_history', 'filter_names_6': 'generator_monthly_report_header', 'filter_names_7': 'generator_baseline_data', 'filter_names_8': 'generator_monthly_report_details_jsonb', 'filter_names_9': 'generator_performance_graph_data', 'filter_names_10': 'ae_normal_status', 'filter_names_11': 'role_permissions', 'filter_names_12': 'shop_trial_session', 'filter_names_13': 'monthly_report_header', 'filter_names_14': 'baseline_performance_data', 'filter_names_15': 'me_normal_status', 'filter_names_16': 'me_warning_alert', 'filter_names_17': 'me_critical_alert', 'filter_names_18': 'vessel_generator', 'filter_names_19': 'organizations', 'filter_names_20': 'users', 'filter_names_21': 'shop_trial_performance_data', 'filter_names_22': 'monthly_report_details_jsonb', 'filter_names_23': 'monthly_iso_performance_data', 'filter_names_24': 'ae_warning_alert', 'filter_names_25': 'ae_critical_alert', 'filter_names_26': 'ae_alert_summary', 'filter_names_27': 'ae_deviation_history'}
+2025-12-08 18:03:03,045 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_index.indrelid, pg_catalog.pg_class.relname, pg_catalog.pg_index.indisunique, pg_catalog.pg_constraint.conrelid IS NOT NULL AS has_constraint, pg_catalog.pg_index.indoption, pg_catalog.pg_class.reloptions, pg_catalog.pg_am.amname, CASE WHEN (pg_catalog.pg_index.indpred IS NOT NULL) THEN pg_catalog.pg_get_expr(pg_catalog.pg_index.indpred, pg_catalog.pg_index.indrelid) END AS filter_definition, pg_catalog.pg_index.indnkeyatts, pg_catalog.pg_index.indnullsnotdistinct, idx_cols.elements, idx_cols.elements_is_expr, idx_cols.elements_opclass, idx_cols.elements_opdefault 
+FROM pg_catalog.pg_index JOIN pg_catalog.pg_class ON pg_catalog.pg_index.indexrelid = pg_catalog.pg_class.oid JOIN pg_catalog.pg_am ON pg_catalog.pg_class.relam = pg_catalog.pg_am.oid LEFT OUTER JOIN (SELECT idx_attr.indexrelid AS indexrelid, min(idx_attr.indrelid) AS min_1, array_agg(idx_attr.element ORDER BY idx_attr.ord) AS elements, array_agg(idx_attr.is_expr ORDER BY idx_attr.ord) AS elements_is_expr, array_agg(idx_attr.opcname ORDER BY idx_attr.ord) AS elements_opclass, array_agg(idx_attr.opcdefault ORDER BY idx_attr.ord) AS elements_opdefault 
+FROM (SELECT idx.indexrelid AS indexrelid, idx.indrelid AS indrelid, idx.ord AS ord, CASE WHEN (idx.attnum = %(attnum_1)s) THEN pg_catalog.pg_get_indexdef(idx.indexrelid, idx.ord + %(ord_1)s, %(pg_get_indexdef_1)s) ELSE CAST(pg_catalog.pg_attribute.attname AS TEXT) END AS element, idx.attnum = %(attnum_2)s AS is_expr, pg_catalog.pg_opclass.opcname AS opcname, pg_catalog.pg_opclass.opcdefault AS opcdefault 
+FROM (SELECT pg_catalog.pg_index.indexrelid AS indexrelid, pg_catalog.pg_index.indrelid AS indrelid, unnest(pg_catalog.pg_index.indkey) AS attnum, unnest(pg_catalog.pg_index.indclass) AS att_opclass, generate_subscripts(pg_catalog.pg_index.indkey, %(generate_subscripts_1)s) AS ord 
+FROM pg_catalog.pg_index 
+WHERE NOT pg_catalog.pg_index.indisprimary AND pg_catalog.pg_index.indrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS idx LEFT OUTER JOIN pg_catalog.pg_attribute ON pg_catalog.pg_attribute.attnum = idx.attnum AND pg_catalog.pg_attribute.attrelid = idx.indrelid LEFT OUTER JOIN pg_catalog.pg_opclass ON pg_catalog.pg_opclass.oid = idx.att_opclass 
+WHERE idx.indrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS idx_attr GROUP BY idx_attr.indexrelid) AS idx_cols ON pg_catalog.pg_index.indexrelid = idx_cols.indexrelid LEFT OUTER JOIN pg_catalog.pg_constraint ON pg_catalog.pg_index.indrelid = pg_catalog.pg_constraint.conrelid AND pg_catalog.pg_index.indexrelid = pg_catalog.pg_constraint.conindid AND pg_catalog.pg_constraint.contype = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s]) 
+WHERE pg_catalog.pg_index.indrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s) AND NOT pg_catalog.pg_index.indisprimary ORDER BY pg_catalog.pg_index.indrelid, pg_catalog.pg_class.relname
+2025-12-08 18:03:03,048 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00362s] {'attnum_1': 0, 'ord_1': 1, 'pg_get_indexdef_1': True, 'attnum_2': 0, 'generate_subscripts_1': 1, 'param_1': 'p', 'param_2': 'u', 'param_3': 'x', 'oids_1': 26272, 'oids_2': 25860, 'oids_3': 26290, 'oids_4': 26510, 'oids_5': 26533, 'oids_6': 26595, 'oids_7': 26555, 'oids_8': 26578, 'oids_9': 26611, 'oids_10': 26625, 'oids_11': 26321, 'oids_12': 26332, 'oids_13': 26353, 'oids_14': 26374, 'oids_15': 26392, 'oids_16': 26400, 'oids_17': 26408, 'oids_18': 26416, 'oids_19': 26432, 'oids_20': 26308, 'oids_21': 26448, 'oids_22': 26468, 'oids_23': 26486, 'oids_24': 26644, 'oids_25': 26663, 'oids_26': 26682, 'oids_27': 26704}
+2025-12-08 18:03:03,077 | sqlalchemy.engine.Engine | INFO     | SELECT attr.conrelid, array_agg(CAST(attr.attname AS TEXT) ORDER BY attr.ord) AS cols, attr.conname, min(attr.description) AS description, min(attr.indnkeyatts) AS indnkeyatts, bool_and(attr.indnullsnotdistinct) AS indnullsnotdistinct 
+FROM (SELECT con.conrelid AS conrelid, con.conname AS conname, con.description AS description, con.ord AS ord, con.indnkeyatts AS indnkeyatts, con.indnullsnotdistinct AS indnullsnotdistinct, pg_catalog.pg_attribute.attname AS attname 
+FROM pg_catalog.pg_attribute JOIN (SELECT pg_catalog.pg_constraint.conrelid AS conrelid, pg_catalog.pg_constraint.conname AS conname, unnest(pg_catalog.pg_index.indkey) AS attnum, generate_subscripts(pg_catalog.pg_index.indkey, %(generate_subscripts_1)s) AS ord, pg_catalog.pg_index.indnkeyatts AS indnkeyatts, pg_catalog.pg_index.indnullsnotdistinct AS indnullsnotdistinct, pg_catalog.pg_description.description AS description 
+FROM pg_catalog.pg_constraint JOIN pg_catalog.pg_index ON pg_catalog.pg_constraint.conindid = pg_catalog.pg_index.indexrelid LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_description.objoid = pg_catalog.pg_constraint.oid 
+WHERE pg_catalog.pg_constraint.contype = %(contype)s AND pg_catalog.pg_constraint.conrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS con ON pg_catalog.pg_attribute.attnum = con.attnum AND pg_catalog.pg_attribute.attrelid = con.conrelid 
+WHERE con.conrelid IN (%(oids_1)s, %(oids_2)s, %(oids_3)s, %(oids_4)s, %(oids_5)s, %(oids_6)s, %(oids_7)s, %(oids_8)s, %(oids_9)s, %(oids_10)s, %(oids_11)s, %(oids_12)s, %(oids_13)s, %(oids_14)s, %(oids_15)s, %(oids_16)s, %(oids_17)s, %(oids_18)s, %(oids_19)s, %(oids_20)s, %(oids_21)s, %(oids_22)s, %(oids_23)s, %(oids_24)s, %(oids_25)s, %(oids_26)s, %(oids_27)s)) AS attr GROUP BY attr.conrelid, attr.conname ORDER BY attr.conrelid, attr.conname
+2025-12-08 18:03:03,079 | sqlalchemy.engine.Engine | INFO     | [cached since 0.1032s ago] {'generate_subscripts_1': 1, 'contype': 'u', 'oids_1': 26272, 'oids_2': 25860, 'oids_3': 26290, 'oids_4': 26510, 'oids_5': 26533, 'oids_6': 26595, 'oids_7': 26555, 'oids_8': 26578, 'oids_9': 26611, 'oids_10': 26625, 'oids_11': 26321, 'oids_12': 26332, 'oids_13': 26353, 'oids_14': 26374, 'oids_15': 26392, 'oids_16': 26400, 'oids_17': 26408, 'oids_18': 26416, 'oids_19': 26432, 'oids_20': 26308, 'oids_21': 26448, 'oids_22': 26468, 'oids_23': 26486, 'oids_24': 26644, 'oids_25': 26663, 'oids_26': 26682, 'oids_27': 26704}
+2025-12-08 18:03:03,097 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname, pg_catalog.pg_description.description 
+FROM pg_catalog.pg_class LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_class.oid = pg_catalog.pg_description.objoid AND pg_catalog.pg_description.objsubid = %(objsubid_1)s AND pg_catalog.pg_description.classoid = CAST(%(param_1)s AS REGCLASS) JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_2)s, %(param_3)s, %(param_4)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s AND pg_catalog.pg_class.relname IN (%(filter_names_1)s, %(filter_names_2)s, %(filter_names_3)s, %(filter_names_4)s, %(filter_names_5)s, %(filter_names_6)s, %(filter_names_7)s, %(filter_names_8)s, %(filter_names_9)s, %(filter_names_10)s, %(filter_names_11)s, %(filter_names_12)s, %(filter_names_13)s, %(filter_names_14)s, %(filter_names_15)s, %(filter_names_16)s, %(filter_names_17)s, %(filter_names_18)s, %(filter_names_19)s, %(filter_names_20)s, %(filter_names_21)s, %(filter_names_22)s, %(filter_names_23)s, %(filter_names_24)s, %(filter_names_25)s, %(filter_names_26)s, %(filter_names_27)s)
+2025-12-08 18:03:03,098 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00230s] {'objsubid_1': 0, 'param_1': 'pg_catalog.pg_class', 'param_2': 'r', 'param_3': 'p', 'param_4': 'f', 'nspname_1': 'pg_catalog', 'filter_names_1': 'luboil_report', 'filter_names_2': 'vessel_info', 'filter_names_3': 'luboil_sample', 'filter_names_4': 'me_alert_summary', 'filter_names_5': 'me_deviation_history', 'filter_names_6': 'generator_monthly_report_header', 'filter_names_7': 'generator_baseline_data', 'filter_names_8': 'generator_monthly_report_details_jsonb', 'filter_names_9': 'generator_performance_graph_data', 'filter_names_10': 'ae_normal_status', 'filter_names_11': 'role_permissions', 'filter_names_12': 'shop_trial_session', 'filter_names_13': 'monthly_report_header', 'filter_names_14': 'baseline_performance_data', 'filter_names_15': 'me_normal_status', 'filter_names_16': 'me_warning_alert', 'filter_names_17': 'me_critical_alert', 'filter_names_18': 'vessel_generator', 'filter_names_19': 'organizations', 'filter_names_20': 'users', 'filter_names_21': 'shop_trial_performance_data', 'filter_names_22': 'monthly_report_details_jsonb', 'filter_names_23': 'monthly_iso_performance_data', 'filter_names_24': 'ae_warning_alert', 'filter_names_25': 'ae_critical_alert', 'filter_names_26': 'ae_alert_summary', 'filter_names_27': 'ae_deviation_history'}
+2025-12-08 18:03:03,111 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname, pg_catalog.pg_constraint.conname, CASE WHEN (pg_catalog.pg_constraint.oid IS NOT NULL) THEN pg_catalog.pg_get_constraintdef(pg_catalog.pg_constraint.oid, %(pg_get_constraintdef_1)s) END AS anon_1, pg_catalog.pg_description.description 
+FROM pg_catalog.pg_class LEFT OUTER JOIN pg_catalog.pg_constraint ON pg_catalog.pg_class.oid = pg_catalog.pg_constraint.conrelid AND pg_catalog.pg_constraint.contype = %(contype_1)s LEFT OUTER JOIN pg_catalog.pg_description ON pg_catalog.pg_description.objoid = pg_catalog.pg_constraint.oid JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s AND pg_catalog.pg_class.relname IN (%(filter_names_1)s, %(filter_names_2)s, %(filter_names_3)s, %(filter_names_4)s, %(filter_names_5)s, %(filter_names_6)s, %(filter_names_7)s, %(filter_names_8)s, %(filter_names_9)s, %(filter_names_10)s, %(filter_names_11)s, %(filter_names_12)s, %(filter_names_13)s, %(filter_names_14)s, %(filter_names_15)s, %(filter_names_16)s, %(filter_names_17)s, %(filter_names_18)s, %(filter_names_19)s, %(filter_names_20)s, %(filter_names_21)s, %(filter_names_22)s, %(filter_names_23)s, %(filter_names_24)s, %(filter_names_25)s, %(filter_names_26)s, %(filter_names_27)s) ORDER BY pg_catalog.pg_class.relname, pg_catalog.pg_constraint.conname
+2025-12-08 18:03:03,113 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00251s] {'pg_get_constraintdef_1': True, 'contype_1': 'c', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'nspname_1': 'pg_catalog', 'filter_names_1': 'luboil_report', 'filter_names_2': 'vessel_info', 'filter_names_3': 'luboil_sample', 'filter_names_4': 'me_alert_summary', 'filter_names_5': 'me_deviation_history', 'filter_names_6': 'generator_monthly_report_header', 'filter_names_7': 'generator_baseline_data', 'filter_names_8': 'generator_monthly_report_details_jsonb', 'filter_names_9': 'generator_performance_graph_data', 'filter_names_10': 'ae_normal_status', 'filter_names_11': 'role_permissions', 'filter_names_12': 'shop_trial_session', 'filter_names_13': 'monthly_report_header', 'filter_names_14': 'baseline_performance_data', 'filter_names_15': 'me_normal_status', 'filter_names_16': 'me_warning_alert', 'filter_names_17': 'me_critical_alert', 'filter_names_18': 'vessel_generator', 'filter_names_19': 'organizations', 'filter_names_20': 'users', 'filter_names_21': 'shop_trial_performance_data', 'filter_names_22': 'monthly_report_details_jsonb', 'filter_names_23': 'monthly_iso_performance_data', 'filter_names_24': 'ae_warning_alert', 'filter_names_25': 'ae_critical_alert', 'filter_names_26': 'ae_alert_summary', 'filter_names_27': 'ae_deviation_history'}
+2025-12-08 18:03:03,131 | sqlalchemy.engine.Engine | INFO     | SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s]) AND pg_catalog.pg_class.relpersistence = %(relpersistence_1)s AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2025-12-08 18:03:03,133 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00181s] {'param_1': 'r', 'param_2': 'p', 'relpersistence_1': 't', 'nspname_1': 'pg_catalog'}
+2025-12-08 18:03:03,187 | sqlalchemy.engine.Engine | INFO     | ROLLBACK
+2025-12-08 18:03:03,189 | sqlalchemy.engine.Engine | INFO     | BEGIN (implicit)
+2025-12-08 18:03:03,190 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM luboil_report
+2025-12-08 18:03:03,191 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00062s] {}
+2025-12-08 18:03:03,195 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM vessel_info
+2025-12-08 18:03:03,196 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00058s] {}
+2025-12-08 18:03:03,201 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM luboil_sample
+2025-12-08 18:03:03,202 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00105s] {}
+2025-12-08 18:03:03,207 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM me_alert_summary
+2025-12-08 18:03:03,208 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00093s] {}
+2025-12-08 18:03:03,220 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM monthly_report_header
+2025-12-08 18:03:03,222 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00146s] {}
+2025-12-08 18:03:03,230 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM me_deviation_history
+2025-12-08 18:03:03,231 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00120s] {}
+2025-12-08 18:03:03,243 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM generator_monthly_report_header
+2025-12-08 18:03:03,244 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00147s] {}
+2025-12-08 18:03:03,251 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM vessel_generator
+2025-12-08 18:03:03,252 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00130s] {}
+2025-12-08 18:03:03,260 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM generator_baseline_data
+2025-12-08 18:03:03,261 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00164s] {}
+2025-12-08 18:03:03,270 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM generator_monthly_report_details_jsonb
+2025-12-08 18:03:03,272 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00132s] {}
+2025-12-08 18:03:03,277 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM generator_performance_graph_data
+2025-12-08 18:03:03,278 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00125s] {}
+2025-12-08 18:03:03,284 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM ae_normal_status
+2025-12-08 18:03:03,286 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00182s] {}
+2025-12-08 18:03:03,293 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM role_permissions
+2025-12-08 18:03:03,294 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00130s] {}
+2025-12-08 18:03:03,301 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM shop_trial_session
+2025-12-08 18:03:03,303 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00252s] {}
+2025-12-08 18:03:03,314 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM baseline_performance_data
+2025-12-08 18:03:03,316 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00223s] {}
+2025-12-08 18:03:03,326 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM me_normal_status
+2025-12-08 18:03:03,328 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00194s] {}
+2025-12-08 18:03:03,334 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM me_warning_alert
+2025-12-08 18:03:03,336 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00216s] {}
+2025-12-08 18:03:03,343 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM me_critical_alert
+2025-12-08 18:03:03,345 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00268s] {}
+2025-12-08 18:03:03,352 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM organizations
+2025-12-08 18:03:03,354 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00209s] {}
+2025-12-08 18:03:03,362 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM users
+2025-12-08 18:03:03,364 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00159s] {}
+2025-12-08 18:03:03,371 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM shop_trial_performance_data
+2025-12-08 18:03:03,372 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00168s] {}
+2025-12-08 18:03:03,383 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM monthly_report_details_jsonb
+2025-12-08 18:03:03,384 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00152s] {}
+2025-12-08 18:03:03,395 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM monthly_iso_performance_data
+2025-12-08 18:03:03,396 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00151s] {}
+2025-12-08 18:03:03,404 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM ae_warning_alert
+2025-12-08 18:03:03,405 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00127s] {}
+2025-12-08 18:03:03,411 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM ae_critical_alert
+2025-12-08 18:03:03,412 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00092s] {}
+2025-12-08 18:03:03,416 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM ae_alert_summary
+2025-12-08 18:03:03,417 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00151s] {}
+2025-12-08 18:03:03,422 | sqlalchemy.engine.Engine | INFO     | SELECT COUNT(*) FROM ae_deviation_history
+2025-12-08 18:03:03,423 | sqlalchemy.engine.Engine | INFO     | [generated in 0.00148s] {}
+2025-12-08 18:03:03,428 | sqlalchemy.engine.Engine | INFO     | ROLLBACK
+2025-12-08 18:03:03,430 | app.database         | INFO     | 📊 Current table row counts:
+2025-12-08 18:03:03,430 | app.database         | INFO     |   luboil_report: 0 rows
+2025-12-08 18:03:03,431 | app.database         | INFO     |   vessel_info: 8 rows
+2025-12-08 18:03:03,431 | app.database         | INFO     |   luboil_sample: 0 rows
+2025-12-08 18:03:03,431 | app.database         | INFO     |   me_alert_summary: 1 rows
+2025-12-08 18:03:03,432 | app.database         | INFO     |   monthly_report_header: 1 rows
+2025-12-08 18:03:03,432 | app.database         | INFO     |   me_deviation_history: 1 rows
+2025-12-08 18:03:03,432 | app.database         | INFO     |   generator_monthly_report_header: 0 rows
+2025-12-08 18:03:03,432 | app.database         | INFO     |   vessel_generator: 0 rows
+2025-12-08 18:03:03,433 | app.database         | INFO     |   generator_baseline_data: 0 rows
+2025-12-08 18:03:03,433 | app.database         | INFO     |   generator_monthly_report_details_jsonb: 0 rows
+2025-12-08 18:03:03,434 | app.database         | INFO     |   generator_performance_graph_data: 0 rows
+2025-12-08 18:03:03,434 | app.database         | INFO     |   ae_normal_status: 0 rows
+2025-12-08 18:03:03,434 | app.database         | INFO     |   role_permissions: 4 rows
+2025-12-08 18:03:03,435 | app.database         | INFO     |   shop_trial_session: 0 rows
+2025-12-08 18:03:03,435 | app.database         | INFO     |   baseline_performance_data: 0 rows
+2025-12-08 18:03:03,436 | app.database         | INFO     |   me_normal_status: 0 rows
+2025-12-08 18:03:03,436 | app.database         | INFO     |   me_warning_alert: 0 rows
+2025-12-08 18:03:03,437 | app.database         | INFO     |   me_critical_alert: 0 rows
+2025-12-08 18:03:03,437 | app.database         | INFO     |   organizations: 2 rows
+2025-12-08 18:03:03,438 | app.database         | INFO     |   users: 1 rows
+2025-12-08 18:03:03,438 | app.database         | INFO     |   shop_trial_performance_data: 0 rows
+2025-12-08 18:03:03,439 | app.database         | INFO     |   monthly_report_details_jsonb: 1 rows
+2025-12-08 18:03:03,439 | app.database         | INFO     |   monthly_iso_performance_data: 1 rows
+2025-12-08 18:03:03,439 | app.database         | INFO     |   ae_warning_alert: 0 rows
+2025-12-08 18:03:03,440 | app.database         | INFO     |   ae_critical_alert: 0 rows
+2025-12-08 18:03:03,440 | app.database         | INFO     |   ae_alert_summary: 0 rows
+2025-12-08 18:03:03,441 | app.database         | INFO     |   ae_deviation_history: 0 rows
+2025-12-08 18:03:03,441 | __main__             | INFO     | Extracting Main Engine data from Excel file...
+2025-12-08 18:03:04,456 | app.excel_loader     | INFO     | Loaded Excel file with 5 sheets: ['vessel_info', 'shop_trial_session', 'shop_trial_performance_data', 'monthly_report_header', 'monthly_report_details_jsonb']
+2025-12-08 18:03:04,457 | app.excel_loader     | INFO     | Processing sheet: vessel_info
+2025-12-08 18:03:04,464 | app.excel_loader     | INFO     | Processing sheet: shop_trial_session
+2025-12-08 18:03:04,472 | app.excel_loader     | INFO     | Processing sheet: shop_trial_performance_data
+2025-12-08 18:03:04,528 | app.excel_loader     | INFO     | Processing sheet: monthly_report_header
+2025-12-08 18:03:04,534 | app.excel_loader     | INFO     | Processing sheet: monthly_report_details_jsonb
+2025-12-08 18:03:04,537 | app.excel_loader     | INFO     | Extraction summary: {'vessels': 8, 'sessions': 8, 'performance_data': 54, 'crank_deflections': 0, 'bearing_temperatures': 0, 'monthly_headers': 0, 'monthly_details': 0}
+2025-12-08 18:03:04,538 | __main__             | INFO     | Main Engine data extraction summary:
+2025-12-08 18:03:04,538 | __main__             | INFO     |   vessels: 8 records
+2025-12-08 18:03:04,538 | __main__             | INFO     |   sessions: 8 records
+2025-12-08 18:03:04,539 | __main__             | INFO     |   performance_data: 54 records
+2025-12-08 18:03:04,539 | __main__             | INFO     |   crank_deflections: 0 records
+2025-12-08 18:03:04,540 | __main__             | INFO     |   bearing_temperatures: 0 records
+2025-12-08 18:03:04,541 | __main__             | INFO     |   monthly_headers: 0 records
+2025-12-08 18:03:04,541 | __main__             | INFO     |   monthly_details: 0 records
+2025-12-08 18:03:04,542 | __main__             | INFO     | Extracting Auxiliary Engine data from Excel file...
+2025-12-08 18:03:04,561 | app.ae_excel_loader  | INFO     | Loaded AE Excel file: C:\Users\GOKUL\Desktop\Ozellar_project\Aepms-backend\data\ae_shop_trial.xlsx
+2025-12-08 18:03:04,638 | app.ae_excel_loader  | INFO     | AE extraction: 18 generators, 90 baseline records
+2025-12-08 18:03:04,638 | __main__             | INFO     | Auxiliary Engine data extraction summary:
+2025-12-08 18:03:04,638 | __main__             | INFO     |   vessel_generators: 18 records
+2025-12-08 18:03:04,638 | __main__             | INFO     |   generator_baseline_data: 90 records
+2025-12-08 18:03:04,639 | __main__             | INFO     | Loading Main Engine data into PostgreSQL database...
+2025-12-08 18:03:04,639 | app.data_loader      | INFO     | Starting optimized data loading process...
+2025-12-08 18:03:04,640 | app.data_loader      | INFO     | Pre-loading existing data for efficient processing...
+2025-12-08 18:03:04,641 | app.database         | ERROR    | Database session error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
+2025-12-08 18:03:04,642 | app.data_loader      | ERROR    | [load_all_data] One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined. | Record: Critical error during loading
+2025-12-08 18:03:04,643 | __main__             | ERROR    | Failed to load Main Engine data into database: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
+2025-12-08 18:03:04,643 | __main__             | WARNING  | Continuing with AE data loading
+2025-12-08 18:03:04,644 | __main__             | INFO     | Loading Auxiliary Engine data into PostgreSQL database...
+2025-12-08 18:03:04,645 | app.ae_data_loader   | INFO     | Starting AE data loading...
+2025-12-08 18:03:04,646 | app.database         | ERROR    | Database session error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
+2025-12-08 18:03:04,646 | app.ae_data_loader   | ERROR    | [load_all_data] One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
+2025-12-08 18:03:04,647 | __main__             | ERROR    | Failed to load AE data into database: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[VesselInfo(vessel_info)]'. Original exception was: When initializing mapper Mapper[VesselInfo(vessel_info)], expression 'LuboilReport' failed to locate a name ('LuboilReport'). If this is a class name, consider adding this relationship() to the <class 'app.models.VesselInfo'> class after both dependent classes have been defined.
